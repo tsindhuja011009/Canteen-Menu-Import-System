@@ -1,0 +1,13 @@
+item_id,item_name,category,price,stock
+101,Masala Dosa,Breakfast,45,30
+102,Idli Sambar,Breakfast,30,50
+103,Veg Biryani,Lunch,90,25
+104,Chicken Fried Rice,Lunch,abc,20
+105,Samosa,Snacks,15,40
+106,,Beverages,20,15
+107,Filter Coffee,Beverages,25,-5
+108,Paneer Roll,Snacks,60,18
+109,Curd Rice,Lunch,50,0
+110,Mango Juice,Beverages,-35,10
+111,Poha,Breakfast,35,22
+112,Tea,Beverages,15,60
